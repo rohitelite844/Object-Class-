@@ -19,7 +19,6 @@ public class Area {
         
 		Scanner sc = new Scanner(System.in);
 		rec c=new rec();
-		c.setDim(4,5);
 		System.out.println("Enter the Length of Reactangle:");
 		int l = sc.nextInt();
 		System.out.println("Enter the Breadth of Reactangle:");
